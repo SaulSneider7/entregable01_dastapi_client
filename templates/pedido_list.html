@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+
+<a href="/pedidos/nuevo"
+class="btn btn-success mb-3">
+
+Nuevo Pedido
+
+</a>
+
+
+
+<table class="table table-bordered">
+
+
+<tr>
+
+<th>ID</th>
+<th>DNI</th>
+<th>Cliente</th>
+<th>Producto</th>
+<th>Cantidad</th>
+<th>Total</th>
+<th>Acciones</th>
+
+</tr>
+
+
+
+{% for p in pedidos %}
+
+
+<tr>
+
+<td>
+{{p.id_pedido}}
+</td>
+
+
+<td>
+{{p.dni}}
+</td>
+
+
+<td>
+{{p.cliente}}
+</td>
+
+
+<td>
+{{p.producto}}
+</td>
+
+
+<td>
+{{p.cantidad}}
+</td>
+
+
+<td>
+S/ {{p.total}}
+</td>
+
+
+<td>
+
+<a class="btn btn-warning btn-sm"
+href="/pedidos/editar/{{p.id_pedido}}">
+Editar
+</a>
+
+
+<a class="btn btn-danger btn-sm"
+href="/pedidos/eliminar/{{p.id_pedido}}">
+Eliminar
+</a>
+
+</td>
+
+</tr>
+
+
+{% endfor %}
+
+
+
+</table>
+
+
+{% endblock %}

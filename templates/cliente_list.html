@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+
+<a href="/clientes/nuevo" class="btn btn-success mb-3">
+
+    Nuevo Cliente
+
+</a>
+
+
+<table class="table table-bordered">
+
+
+    <tr>
+
+        <th>ID</th>
+        <th>DNI</th>
+        <th>Nombres</th>
+        <th>Dirección</th>
+        <th>Teléfono</th>
+
+    </tr>
+
+
+
+    {% for c in clientes %}
+
+
+    <tr>
+
+        <td>
+            {{c.id_cliente}}
+        </td>
+
+
+        <td>
+            {{c.dni}}
+        </td>
+
+
+        <td>
+            {{c.nombres}}
+        </td>
+
+
+        <td>
+            {{c.direccion}}
+        </td>
+
+
+        <td>
+            {{c.telefono}}
+        </td>
+
+
+    </tr>
+
+
+    {% endfor %}
+
+
+
+</table>
+
+
+{% endblock %}

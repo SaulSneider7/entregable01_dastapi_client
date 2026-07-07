@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+
+{% block content %}
+
+
+<h3>
+    Nuevo Cliente
+</h3>
+
+
+
+<form method="post" action="/clientes/guardar">
+
+
+
+    <input class="form-control mb-3" placeholder="DNI" name="dni">
+
+
+
+    <input class="form-control mb-3" placeholder="Nombres" name="nombres">
+
+
+
+    <input class="form-control mb-3" placeholder="Dirección" name="direccion">
+
+
+
+    <input class="form-control mb-3" placeholder="Teléfono" name="telefono">
+
+
+
+    <button class="btn btn-primary">
+
+        Guardar
+
+    </button>
+
+
+</form>
+
+
+
+{% endblock %}
